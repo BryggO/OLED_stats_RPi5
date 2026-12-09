@@ -8,7 +8,7 @@ jobs:
   lint:
     runs-on: docker
     container:
-      image: python:3.15.3-bookworm@sha256:d3ca71716397eeb0f1b8772281f488ddf46f419d68851a5a8cfa2a13b0cec4f9
+      image: python:3.15.3-bookworm@sha256:685b99956d784f6237ddf974377fde9aca9c8ebbc2a294fcc204c5e5d3b8db6c
     steps:
       - run: apt-get update -qq && apt-get install -y -qq nodejs >/dev/null # for the checkout action
       - uses: https://code.forgejo.org/actions/checkout@v4
